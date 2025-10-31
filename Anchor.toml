@@ -1,0 +1,21 @@
+[workspace]
+members = ["program"]
+
+[programs.localnet]
+flashshield = "F1ashShie1dMEVProtected1Arbitrage11111111"
+
+[programs.devnet]
+flashshield = "F1ashShie1dMEVProtected1Arbitrage11111111"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "Devnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"
+
+[test]
+startup_wait = 5000
